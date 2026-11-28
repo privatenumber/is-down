@@ -1,6 +1,6 @@
 ---
 name: is-down
-description: An external service or API is failing, hanging, or timing out; asking whether a service is down; or running `is-down` or importing from `is-down`. Not for failures already traced to local code, configuration, or credentials.
+description: Checking if an external service or API is failing, hanging, timing out, or down via is-down (CLI or library). Not for failures traced to local code, config, or credentials.
 ---
 
 # is-down
